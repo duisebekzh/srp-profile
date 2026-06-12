@@ -1,0 +1,106 @@
+/* ===== Reset - remove default browser spacing ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Page background and font ===== */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6fb;
+  color: #333;
+  line-height: 1.7;
+}
+
+/* ===== Header Section ===== */
+.profile-header {
+  background: linear-gradient(135deg, #4a90d9, #6c5ce7);
+  color: white;
+  text-align: center;
+  padding: 60px 20px 40px;
+  border-radius: 0 0 20px 20px;
+}
+
+/* The circular avatar with initials */
+.avatar {
+  width: 90px;
+  height: 90px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+.name {
+  font-size: 2rem;
+  margin-bottom: 6px;
+}
+
+.tagline {
+  font-size: 1rem;
+  opacity: 0.85;
+}
+
+/* ===== Main content wrapper ===== */
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* ===== Each section is a white "card" ===== */
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 28px 32px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.card h2 {
+  font-size: 1.25rem;
+  color: #4a90d9;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #eef3fc;
+  padding-bottom: 8px;
+}
+
+.card p {
+  color: #555;
+}
+
+/* ===== Tag list (used for skills & interests) ===== */
+.tag-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tag {
+  background-color: #eef3fc;
+  color: #4a90d9;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+/* ===== Special highlight for the goal card ===== */
+.goal-card {
+  border-left: 5px solid #6c5ce7;
+}
+
+/* ===== Footer ===== */
+.footer {
+  text-align: center;
+  padding: 24px;
+  color: #999;
+  font-size: 0.85rem;
+}
